@@ -1,0 +1,48 @@
+{
+  "SELECT": [
+    "show employees",
+    "list all employees",
+    "display department details",
+    "get customer records",
+    "show product list"
+  ],
+
+  "SELECT_WHERE": [
+    "show employees where salary > 20000",
+    "list customers where city is london",
+    "display products where price < 1000",
+    "show students where marks > 80",
+    "get employees where age > 30"
+  ],
+
+  "SELECT_JOIN": [
+    "show employee and department",
+    "list students and courses",
+    "display order and customer",
+    "get employee department details",
+    "show product category"
+  ],
+
+  "SELECT_JOIN_WHERE": [
+    "show employee and department where salary > 30000",
+    "list students and courses where marks > 80",
+    "display order and customer where amount > 5000",
+    "get employee and department where location is london",
+    "show product and category where price > 1000"
+  ],
+
+  "SELECT_AGGREGATE": [
+    "count employees",
+    "average salary of employees",
+    "total sales",
+    "maximum salary",
+    "minimum product price"
+  ],
+
+  "SELECT_GROUP_BY": [
+    "count employees by department",
+    "average salary by department",
+    "total sales by customer",
+    "number of employees in each city"
+  ]
+}
