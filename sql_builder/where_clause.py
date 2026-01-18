@@ -1,6 +1,17 @@
 class WhereClauseBuilder:
-    def build(self, tokens):
-        if "where" not in tokens:
-            return ""
-        idx = tokens.index("where")
-        return f"WHERE {tokens[idx + 1]} {tokens[idx + 2]} {tokens[idx + 3]}"
+    def build(self, tokens, table):
+        operators = {">", "<", ">=", "<=", "=", "!="}
+
+        for i, token in enumerate(tokens):
+            if token in operators:
+                column = tokens[i - 1]
+                operator = token
+                value = tokens[i + 1]
+
+                # convert numeric values
+                if value.isdigit():
+                    value = int(value)
+
+                return table, column, operator, value
+
+        return None

@@ -4,45 +4,73 @@
     "list all employees",
     "display department details",
     "get customer records",
-    "show product list"
+    "show product list",
+    "fetch all users",
+    "retrieve employee information",
+    "give me all departments",
+    "view list of products",
+    "show all records"
   ],
 
   "SELECT_WHERE": [
     "show employees where salary > 20000",
-    "list customers where city is london",
-    "display products where price < 1000",
-    "show students where marks > 80",
-    "get employees where age > 30"
+    "employees with salary greater than 20000",
+    "list customers from london",
+    "get employees whose age is above 30",
+    "display products priced below 1000",
+    "fetch students scoring more than 80",
+    "retrieve employees living in chennai",
+    "show orders where amount >= 5000",
+    "products costing less than 500",
+    "employees having salary between 30000 and 50000"
   ],
 
   "SELECT_JOIN": [
-    "show employee and department",
-    "list students and courses",
-    "display order and customer",
-    "get employee department details",
-    "show product category"
+    "show employee and department details",
+    "list employees with their department",
+    "display students and their courses",
+    "get orders with customer info",
+    "show products and categories",
+    "fetch employee department mapping",
+    "retrieve project assigned employees",
+    "list employees along with projects",
+    "show customer and order details"
   ],
 
   "SELECT_JOIN_WHERE": [
     "show employee and department where salary > 30000",
-    "list students and courses where marks > 80",
-    "display order and customer where amount > 5000",
-    "get employee and department where location is london",
-    "show product and category where price > 1000"
+    "employees and departments located in london",
+    "list students with courses where marks > 80",
+    "orders with customer details where amount > 5000",
+    "employees and projects with role developer",
+    "products and category where price < 1000",
+    "customers with orders above 2000",
+    "employees with departments in chennai",
+    "projects and employees where start date is recent"
   ],
 
   "SELECT_AGGREGATE": [
     "count employees",
+    "number of employees",
     "average salary of employees",
+    "find maximum salary",
+    "minimum product price",
     "total sales",
-    "maximum salary",
-    "minimum product price"
+    "sum of order amounts",
+    "how many customers are there",
+    "what is the highest salary",
+    "lowest marks obtained"
   ],
 
   "SELECT_GROUP_BY": [
     "count employees by department",
-    "average salary by department",
-    "total sales by customer",
-    "number of employees in each city"
+    "average salary grouped by department",
+    "total sales per customer",
+    "number of employees in each city",
+    "count students by course",
+    "average marks per subject",
+    "employees grouped by location",
+    "total orders per customer",
+    "sum of salary by department"
   ]
 }

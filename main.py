@@ -18,7 +18,7 @@ def get_table_from_columns(columns, schema):
     return used_tables
 
 
-query = "average of employee count"
+query = "average of employees"
 
 tp = TextPreprocessor()
 np = NLPProcessor()
@@ -27,10 +27,14 @@ ic = IntentClassifier()
 clean = tp.preprocess(query)
 tokens = tp.lemmatize(tp.remove_stopwords(tp.tokenize(clean)))
 
+print("Clean: ", clean)
+
+print("Tokens: ", tokens)
+
 intent = ic.predict(clean)
 print("Predicted Intent: ", intent)
 
-loader = SchemaLoader("mysql+pymysql://root@localhost:3306/organization")
+loader = SchemaLoader("mysql+pymysql://root:1234@localhost:3306/nl2sql_db")
 schema = loader.load_schema()
 
 print("Schema: ", schema)
@@ -46,7 +50,7 @@ used_tables = get_table_from_columns(columns, schema)
 joins = join_detector.JoinDetector().detect(used_tables, loader)
 print("Joins: ", joins)
 
-where = where_clause.WhereClauseBuilder().build(tokens)
+where = where_clause.WhereClauseBuilder().build(tokens, table)
 print("Where: ", where)
 
 aggregate = aggregate_detection.detect_aggregate(tokens)
